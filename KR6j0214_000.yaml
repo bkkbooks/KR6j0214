@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0214/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 華嚴經心陀羅尼
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T19/T19n1021.xml
+    old_id: T19n1021
+hash: sha256:4a069770dd02521c3842c061d07b314475ec00a7203e5114319a1d100a3ed87e
