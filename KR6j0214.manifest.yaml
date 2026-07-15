@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0214/v1
 canonical_location: https://kanripo.org/bkk/KR6j0214/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 華嚴經心陀羅尼
   identifiers:
@@ -17,10 +17,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6j0214_000.yaml, hash: 'sha256:4a069770dd02521c3842c061d07b314475ec00a7203e5114319a1d100a3ed87e'}
-  - {seq: 1, filename: KR6j0214_001.yaml, hash: 'sha256:df7292fd333610501ebf6a3273458d350f7b01cf03eb6fbaf48e11a97ffe41d0'}
+  - {seq: 1, filename: KR6j0214_001.yaml, hash: 'sha256:25eca811279d705b8b918bf52d5b61680862d4026054038e4231b123e017891e'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0214_000.markers.yaml, hash: 'sha256:7fa93d8902cb9391d6594fc5063baf5201c48c4c818cf0e7734d48a2e2858863'}
-  - {seq: 1, role: markers, filename: assets/KR6j0214_001.markers.yaml, hash: 'sha256:beb24ac15d6b459d02d39dca977cef8d6ccd68aebe7ac90d9928b9402d44bffe'}
+  - {seq: 1, role: markers, filename: assets/KR6j0214_001.markers.yaml, hash: 'sha256:50aff04752efe8f4983296ec801acbfec99850f0e55e5e1a0063ff7fa023e7cb'}
 table_of_contents:
 - ref:
     seq: 1
@@ -32,6 +32,9 @@ table_of_contents:
   label: 華嚴經心陀羅尼
   type: juan
   level: 1
-hash: sha256:8d5cd705b5c71d12baba2827f9c2af51d9edf84bd0dbff4fecd2ad3039432f3f
+hash: sha256:c837d797dcedbb34199142e8591aece06be84f23767cd5080bb9f79ef76c2ded
 editions:
 - short: T
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20

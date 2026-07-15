@@ -12,6 +12,7 @@ markers:
   - {type: xml-element, offset: 32, content: '', id: pT19p0709c2701_end, name: p, role: close, attrs: {'cb:type': dharani, 'xml:id': pT19p0709c2701}}
   - {type: line-break, offset: 32, content: '', id: KR6j0214_T_001-0709c29, ed: T, 'n': 0709c29}
   - {type: xml-element, offset: 32, content: '', id: pT19p0709c2901, name: p, role: open, attrs: {'xml:id': pT19p0709c2901}}
+  - {type: substitution, offset: 41, original: 說, replacement: 説, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19811}}
   - {type: punctuation, offset: 42, content: ，, id: KR6j0214_T_001-bkkpn1}
   - {type: page-break, offset: 49, content: '', id: KR6j0214_T_001-0710a, 'n': 0710a, ed: T, source_xml_id: T19.1021.0710a}
   - {type: line-break, offset: 49, content: '', id: KR6j0214_T_001-0710a01, ed: T, 'n': 0710a01}
@@ -32,10 +33,11 @@ markers:
   - {type: punctuation, offset: 101, content: 。, id: KR6j0214_T_001-bkkpn11}
   - {type: line-break, offset: 103, content: '', id: KR6j0214_T_001-0710a05, ed: T, 'n': 0710a05}
   - {type: punctuation, offset: 107, content: ，, id: KR6j0214_T_001-bkkpn12}
+  - {type: substitution, offset: 110, original: 說, replacement: 説, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19811}}
   - {type: punctuation, offset: 111, content: 。, id: KR6j0214_T_001-bkkpn13}
   - {type: xml-element, offset: 111, content: '', id: pT19p0710a0201_end, name: p, role: close, attrs: {'xml:id': pT19p0710a0201}}
   - {type: line-break, offset: 111, content: '', id: KR6j0214_T_001-0710a06, ed: T, 'n': 0710a06}
   - {type: xml-element, offset: 111, content: '', id: pT19p0710a0601, name: p, role: open, attrs: {'xml:id': pT19p0710a0601}}
   - {type: xml-element, offset: 123, content: '', id: pT19p0710a0601_end, name: p, role: close, attrs: {'xml:id': pT19p0710a0601}}
   back: []
-hash: sha256:beb24ac15d6b459d02d39dca977cef8d6ccd68aebe7ac90d9928b9402d44bffe
+hash: sha256:50aff04752efe8f4983296ec801acbfec99850f0e55e5e1a0063ff7fa023e7cb

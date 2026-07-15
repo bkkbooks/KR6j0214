@@ -25,7 +25,13 @@ assets:
   - {seq: 0, role: markers, filename: assets/KR6j0214_000-T.markers.yaml, hash: 'sha256:039877a70fa872744f097375f85f1b234adf8140abf3d5c2465979703a1ecfa7'}
   - {seq: 1, role: markers, filename: assets/KR6j0214_001-T.markers.yaml, hash: 'sha256:afd52597a0929491a9cda813c00100bf677bcd8f83eb200a99fa93e24def293c'}
 table_of_contents:
-- ref: {seq: 1, marker_id: KR6j0214_T_001-juan-start, span: [body, 0, 123]}
+- ref:
+    seq: 1
+    marker_id: KR6j0214_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 123
   label: 華嚴經心陀羅尼
   type: juan
   level: 1

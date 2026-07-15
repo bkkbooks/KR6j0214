@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 唵枳那枳那怛他伽頭踟婆陛珊隱底婆囉底烏陀慕陀迷唵薩陛梯薩嚩二合訶此陀羅尼是普賢如來說于闐國三藏實叉難陀譯別有本經云若人誦此一遍準誦龍藏中華嚴經上中下三本一遍何況常持若能滿十萬遍者其人敏悟精微洞徹一切教藏至於福聚轉障不可具說上元縣高公寺摩訶衍和尚授
-  hash: sha256:a0e66419197f1c7217c38bfd2808d5cc7da8d7043391251ae096d1da8d3eda94
+  text: 唵枳那枳那怛他伽頭踟婆陛珊隱底婆囉底烏陀慕陀迷唵薩陛梯薩嚩二合訶此陀羅尼是普賢如來説于闐國三藏實叉難陀譯別有本經云若人誦此一遍準誦龍藏中華嚴經上中下三本一遍何況常持若能滿十萬遍者其人敏悟精微洞徹一切教藏至於福聚轉障不可具説上元縣高公寺摩訶衍和尚授
+  hash: sha256:e8f4cdaa8ddb1126e711d0d15d8f2a05c8ae91d63c8f919da709c5559b247e70
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 華嚴經心陀羅尼, id: KR6j0214_T_001-juan-start, juan_n: '001', jhead: 華嚴經心陀羅尼}
 metadata:
@@ -16,4 +16,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T19/T19n1021.xml
     old_id: T19n1021
-hash: sha256:df7292fd333610501ebf6a3273458d350f7b01cf03eb6fbaf48e11a97ffe41d0
+hash: sha256:25eca811279d705b8b918bf52d5b61680862d4026054038e4231b123e017891e
